@@ -2,7 +2,7 @@
 AI-powered social media automation built with Make to generate captions, hooks, hashtags, and content ideas, store them in a content calendar, manage approvals, schedule posts, and prepare content for publishing across social platforms.
 
 
-1. Project Overview
+A. Project Overview
 The AI Social Media Content Generator & Auto-Publisher is a marketing automation project that helps a
 business plan, generate, review, schedule, and publish social media content with less manual effort. Instead of
 creating every caption, hook, hashtag, and posting schedule from scratch, the user submits a simple content
@@ -13,7 +13,7 @@ approval workflow, spreadsheet/database management, and real-world social media 
 students a portfolio-ready project that can be demonstrated to small businesses, creators, training schools,
 churches, event brands, agencies, and startups.
 
-2. Project Goal
+B. Project Goal
 The goal is to create an end-to-end automation that turns a simple content request into ready-to-publish social
 media content, then publishes approved posts automatically.
 1. Collect content requests through a form or Google Sheet.
